@@ -114,8 +114,16 @@
   document.querySelectorAll('.g-item').forEach(function (btn) {
     btn.addEventListener('click', function () {
       lastFocus = btn;
-      var cls = Array.prototype.find.call(btn.classList, function (c) { return c.indexOf('img-') === 0; });
-      lbImg.className = 'lb-img ' + (cls || '');
+     var photo = btn.querySelector('img');
+if (photo) {
+  lbImg.className = 'lb-img';
+  lbImg.style.backgroundImage = 'url("' + (photo.currentSrc || photo.src) + '")';
+  lbImg.setAttribute('role', 'img');
+  lbImg.setAttribute('aria-label', photo.alt);
+} else {
+  var cls = Array.prototype.find.call(btn.classList, function (c) { return c.indexOf('img-') === 0; });
+  lbImg.className = 'lb-img ' + (cls || '');
+}
       lbCap.textContent = btn.getAttribute('data-label') || '';
       lightbox.hidden = false;
       lightbox.querySelector('.lb-close').focus();
@@ -143,4 +151,49 @@
     }, { threshold: 0.12 });
     targets.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
   }
+  // Carruseles de fotos
+  document.querySelectorAll('.carousel').forEach(function (car) {
+    var track = car.querySelector('.carousel-track');
+    var slides = track.children;
+    var dotsBox = car.querySelector('.carousel-dots');
+    var dots = [];
+    Array.prototype.forEach.call(slides, function (_, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Ir a la foto ' + (i + 1));
+      b.addEventListener('click', function () { go(i); });
+      dotsBox.appendChild(b);
+      dots.push(b);
+    });
+    function current() { return Math.round(track.scrollLeft / track.clientWidth) || 0; }
+    function go(i) {
+      i = (i + slides.length) % slides.length;
+      track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' });
+    }
+    function paint() {
+      var c = current();
+      dots.forEach(function (d, i) { d.setAttribute('aria-current', i === c ? 'true' : 'false'); });
+    }
+    car.querySelector('.prev').addEventListener('click', function () { go(current() - 1); });
+    car.querySelector('.next').addEventListener('click', function () { go(current() + 1); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(paint); }, { passive: true });
+    paint();
+  });
+
+  // Ventanas de comodidades (<dialog>)
+  document.querySelectorAll('[data-modal]').forEach(function (btn) {
+    var dlg = document.getElementById(btn.getAttribute('data-modal'));
+    if (!dlg || typeof dlg.showModal !== 'function') return;
+    btn.addEventListener('click', function () {
+      dlg.showModal();
+      document.body.classList.add('modal-open');
+    });
+    dlg.addEventListener('click', function (e) {
+      if (e.target === dlg || e.target.hasAttribute('data-close')) dlg.close();
+    });
+    dlg.addEventListener('close', function () {
+      document.body.classList.remove('modal-open');
+      btn.focus();
+    });
+  });
 })();

@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Logo del Hotel Cuatro Plazas, Casilda">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/logohcp.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
@@ -75,7 +75,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Hotel Cuatro Plazas, ir al inicio">
-        <img src="assets/logohcp.jpg" alt="Logo Hotel Cuatro Plazas" width="64" height="64">
+        <img src="assets/logo1.png" alt="Logo Hotel Cuatro Plazas" width="160" height="64">
         <span class="brand-text">
           <span class="brand-name">Cuatro Plazas</span>
           <span class="brand-sub">H O T E L</span>
@@ -101,88 +101,380 @@
 
   <main id="contenido">
 
-    <section class="page-hero" aria-labelledby="page-title">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Migas de pan"><a href="index.html">Inicio</a> › <span>Habitaciones</span></nav>
-        <h1 id="page-title">Habitaciones en el centro de Casilda</h1>
-        <p class="lead">Ambientes amplios, luminosos y de líneas simples, pensados para descansar después de un día de trabajo o de paseo.</p>
-      </div>
-    </section>
-
-    <section class="availability" id="disponibilidad" aria-labelledby="disp-title">
-      <div class="container">
-        <h2 id="disp-title" class="sr-only">Consultá disponibilidad</h2>
-        <form id="availability-form" class="availability-form" novalidate>
-          <div class="field">
-            <label for="checkin">Ingreso</label>
-            <input type="date" id="checkin" name="checkin" required>
-          </div>
-          <div class="field">
-            <label for="checkout">Egreso</label>
-            <input type="date" id="checkout" name="checkout" required>
-          </div>
-          <div class="field">
-            <label for="guests">Huéspedes</label>
-            <select id="guests" name="guests">
-              <option value="1">1 persona</option>
-              <option value="2" selected>2 personas</option>
-              <option value="3">3 personas</option>
-              <option value="4">4 personas</option>
-              <option value="5+">5 o más</option>
-            </select>
-          </div>
-          <button type="submit" class="btn">Consultar por WhatsApp</button>
-          <p class="form-msg" id="availability-msg" role="alert" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="hab-title">
-      <div class="container two-col">
-        <div>
-          <p class="eyebrow">Alojamiento</p>
-          <h2 id="hab-title">Un lugar cómodo para tu estadía</h2>
-          <p>El Hotel Cuatro Plazas está en pleno centro comercial de Casilda, Santa Fe. Nuestras habitaciones fueron concebidas para brindar el máximo nivel de confort, con un entorno cálido y moderno y atención personalizada.</p>
-          <ul class="check-list">
-            <li>Ambientes amplios y luminosos</li>
-            <li>Líneas simples y espacios cálidos</li>
-            <li>Atención personalizada</li>
-            <li>A dos cuadras de las cuatro plazas</li>
-          </ul>
-          <p>Para conocer los tipos de habitación disponibles y sus tarifas, consultanos por WhatsApp, teléfono o correo.</p>
+    <section class="rooms-hero" aria-labelledby="page-title">
+      
+      <div class="rooms-hero-bg" role="img" aria-label="Habitación del Hotel Cuatro Plazas en Casilda"></div>
+      <div class="rooms-hero-shade"></div>
+      <div class="container rooms-hero-inner">
+        <div class="rooms-hero-text">
+          <nav class="breadcrumb" aria-label="Migas de pan"><a href="index.html">Inicio</a> › <span>Habitaciones</span></nav>
+          <h1 id="page-title">Habitaciones en el centro de Casilda</h1>
+          <p class="lead">Ambientes amplios, luminosos y de líneas simples, pensados para descansar después de un día de trabajo o de paseo.</p>
         </div>
-        <div class="promo-img img-room1" role="img" aria-label="Habitación del Hotel Cuatro Plazas en Casilda"></div>
+
+        <div class="hero-booking" id="disponibilidad">
+          <h2 id="disp-title" class="sr-only">Consultá disponibilidad</h2>
+          <form id="availability-form" class="availability-form frosted" novalidate>
+            <div class="field">
+              <label for="checkin">Ingreso</label>
+              <input type="date" id="checkin" name="checkin" required>
+            </div>
+            <div class="field">
+              <label for="checkout">Egreso</label>
+              <input type="date" id="checkout" name="checkout" required>
+            </div>
+            <div class="field">
+              <label for="guests">Huéspedes</label>
+              <select id="guests" name="guests">
+                <option value="1">1 persona</option>
+                <option value="2" selected>2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5+">5 o más</option>
+              </select>
+            </div>
+            <button type="submit" class="btn">Consultar por WhatsApp</button>
+            <p class="form-msg" id="availability-msg" role="alert" aria-live="polite"></p>
+          </form>
+        </div>
       </div>
     </section>
 
     <section class="section alt" aria-labelledby="para-title">
-      <div class="container">
+      <div class="container wide">
         <header class="section-head">
-          <p class="eyebrow">Para cada viaje</p>
-          <h2 id="para-title">Alojamiento para negocios y turismo</h2>
+          <p class="eyebrow">Nuestras habitaciones</p>
+          <h2 id="para-title">Elegí la habitación ideal para tu estadía</h2>
+          
+              
         </header>
-        <div class="cards">
-          <article class="card">
-            <div class="card-img img-room2" role="img" aria-label="Alojamiento para viajes de negocios en Casilda"></div>
-            <div class="card-body">
-              <h3>Viajes de negocios</h3>
-              <p>Ubicación céntrica, a pasos de comercios y servicios, para que tu estadía laboral sea simple y cómoda.</p>
+        <div class="rooms-grid">
+          <!-- ===== TARJETA: Habitaciones matrimoniales (copiá desde acá hasta "FIN TARJETA" para sumar otra) ===== -->
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones matrimoniales standard">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habmatrimonial.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><img src="assets/bañostandard.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><img src="assets/bañostandard2.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
             </div>
-          </article>
-          <article class="card">
-            <div class="card-img img-room3" role="img" aria-label="Escapadas y turismo en Casilda"></div>
-            <div class="card-body">
-              <h3>Escapadas y turismo</h3>
-              <p>Alojate cerca de las cuatro plazas y recorré Casilda a pie, con un hotel que lleva más de 40 años en el rubro.</p>
+            <div class="room-body">
+              <h3>Habitación matrimonial standard</h3>
+              <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+    </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>25 m²</span>
+  </span>
+</p>
+              <p>Ideales para parejas o para quienes viajan solos. Ambientes cálidos y luminosos para descansar con total comodidad.</p>
+              <button type="button" class="btn" data-modal="modal-matrimoniales-standard" aria-haspopup="dialog">Ver comodidades</button>
             </div>
+
+            <dialog class="room-modal" id="modal-matrimoniales-standard" aria-labelledby="modal-matrimoniales-standard-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-matrimoniales-standardD-title">Comodidades<br>Habitación matrimonial standard</h3>
+              <hr>
+              
+              <ul class="amenities">
+        <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>Cama tamaño 1.60 x 2.00 </span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV 32"</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>A/A frio-calor y calefacción centralizada</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+        
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20matrimoniales%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
           </article>
-          <article class="card">
-            <div class="card-img img-promo" role="img" aria-label="Eventos y celebraciones con alojamiento en Casilda"></div>
-            <div class="card-body">
-              <h3>Eventos y celebraciones</h3>
-              <p>Si venís a un evento en la ciudad, consultanos. También contamos con <a href="salon-de-eventos.html">salón de eventos</a>.</p>
+          <!-- ===== FIN TARJETA ===== -->
+
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones matrimoniales">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habmatrimonialsuperior1.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><img src="assets/habmatrimonialsuperior.jpg" alt="Descripción de la foto" loading="lazy" width="900" height="700"></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><img src="assets/bañosuperior.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><img src="assets/bañomatrisuperior.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
             </div>
+            <div class="room-body">
+              <h3>Habitación matrimonial superior</h3>
+              <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+    </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>25 m²</span>
+  </span>
+</p>
+              <p>Ideales para parejas o para quienes viajan solos. Ambientes cálidos y luminosos para descansar con total comodidad.</p>
+              <button type="button" class="btn" data-modal="modal-matrimoniales" aria-haspopup="dialog">Ver comodidades</button>
+            </div>
+
+            <dialog class="room-modal" id="modal-matrimoniales" aria-labelledby="modal-matrimoniales-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-matrimoniales-title">Comodidades<br>Habitaciones matrimoniales superiores</h3>
+              <hr>
+              
+              <ul class="amenities">
+        <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>Cama tamaño King Size (2 x 2)</span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV 43"</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>A/A frio-calor y calefacción centralizada</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+        <li><img src="assets/refrigerador.png" alt="" width="22" height="22"><span>Frigobar</span></li>
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+        <li><img src="assets/vestidor.png" alt="" width="22" height="22"><span>Vestidor</span></li>
+        <li><img src="assets/banera-de-hidromasaje.png" alt="" width="22" height="22"><span>Banera con hidromasaje</span></li>
+        <!--<li><img src="assets/pava.png" alt="" width="22" height="22"><span>Bandeja de cortesía</span></li> -->
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20matrimoniales%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
           </article>
+
+          <!-- ===== TARJETA: Habitaciones triples (copiá desde acá hasta "FIN TARJETA" para sumar otra) ===== -->
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones triples">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habtriple.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"> </div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><img src="assets/habtriple2.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><img src="assets/bañotriple.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
+            </div>
+            <div class="room-body">
+              <h3>Habitaciones triples</h3>
+              <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+    </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>25 m²</span>
+  </span>
+</p>
+               
+              <p>Espacio pensado para tres personas, ideal para familias pequeñas, amigos o compañeros de trabajo.</p>
+              <button type="button" class="btn" data-modal="modal-triples" aria-haspopup="dialog">Ver comodidades</button>
+            </div>
+
+            <dialog class="room-modal" id="modal-triples" aria-labelledby="modal-triples-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-triples-title">Comodidades<br>Habitaciones triples</h3>
+              <hr>
+              
+              <ul class="amenities">
+       <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>Cama matrimonial + 1 cama o 3 individuales</span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>Aire acondicionado y calefacción</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+       
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20triples%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
+          </article>
+          <!-- ===== FIN TARJETA ===== -->
+
+          <!-- ===== TARJETA: Habitaciones cuádruples (copiá desde acá hasta "FIN TARJETA" para sumar otra) ===== -->
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones cuádruples">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habcuadruple.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"> </div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><img src="assets/habitacioncuadruple1.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><img src="assets/bañosuperiortriple.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"> </div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
+            </div>
+            <div class="room-body">
+              <h3>Habitaciones cuádruples</h3>
+            <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      
+    </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>30 m²</span>
+  </span>
+</p>
+              <p>Amplias y cómodas para cuatro personas. Una buena opción para familias y grupos.</p>
+              <button type="button" class="btn" data-modal="modal-cuadruples" aria-haspopup="dialog">Ver comodidades</button>
+            </div>
+
+            <dialog class="room-modal" id="modal-cuadruples" aria-labelledby="modal-cuadruples-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-cuadruples-title">Comodidades<br>Habitaciones cuádruples</h3>
+              <hr>
+              
+               <ul class="amenities">
+        <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>Cama matrimonial + 2 camas ó 4 camas individuales</span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV 43"</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>A/A frio-calor y calefacción centralizada</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+     
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+        <li><img src="assets/vestidor.png" alt="" width="22" height="22"><span>Vestidor</span></li>
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20cu%C3%A1druples%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
+          </article>
+          <!-- ===== FIN TARJETA ===== -->
+
+          <!-- ===== TARJETA: Habitaciones individuales (copiá desde acá hasta "FIN TARJETA" para sumar otra) ===== -->
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones individuales">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habdoble.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"> </div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><div class="ph-img" role="img" aria-label="Habitaciones individuales del Hotel Cuatro Plazas, foto 2"></div></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><div class="ph-img" role="img" aria-label="Habitaciones individuales del Hotel Cuatro Plazas, foto 3"></div></div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
+            </div>
+            <div class="room-body">
+              <h3>Habitaciones singles</h3>
+              <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>18m²</span>
+  </span>
+</p>
+              <p>Simples y funcionales para quienes viajan solos por trabajo o turismo.</p>
+              <button type="button" class="btn" data-modal="modal-individuales" aria-haspopup="dialog">Ver comodidades</button>
+            </div>
+
+            <dialog class="room-modal" id="modal-individuales" aria-labelledby="modal-individuales-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-individuales-title">Comodidades<br>Habitaciones individuales</h3>
+              <hr>
+             
+              <ul class="amenities">
+        <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>Cama individual</span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV 43"</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>A/A frio-calor y calefacción centralizada</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+       
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+        <li><img src="assets/vestidor.png" alt="" width="22" height="22"><span>Vestidor</span></li>
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20individuales%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
+          </article>
+          <!-- ===== FIN TARJETA ===== -->
+
+          <!-- ===== TARJETA: Habitaciones dobles (copiá desde acá hasta "FIN TARJETA" para sumar otra) ===== -->
+          <article class="card room-card">
+            <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de habitaciones dobles">
+              <div class="carousel-track">
+                <div class="slide ph1" role="group" aria-roledescription="diapositiva" aria-label="Foto 1 de 3"><img src="assets/habdoble.jpg" alt="Descripción de la foto" loading="lazy" width="1200" height="800"> </div>
+                <div class="slide ph2" role="group" aria-roledescription="diapositiva" aria-label="Foto 2 de 3"><div class="ph-img" role="img" aria-label="Habitaciones dobles del Hotel Cuatro Plazas, foto 2"></div></div>
+                <div class="slide ph3" role="group" aria-roledescription="diapositiva" aria-label="Foto 3 de 3"><div class="ph-img" role="img" aria-label="Habitaciones dobles del Hotel Cuatro Plazas, foto 3"></div></div>
+              </div>
+              <button type="button" class="carousel-btn prev" aria-label="Foto anterior">&#10094;</button>
+              <button type="button" class="carousel-btn next" aria-label="Foto siguiente">&#10095;</button>
+              <div class="carousel-dots"></div>
+            </div>
+            <div class="room-body">
+              <h3>Habitaciones dobles</h3>
+              <p class="room-cap">
+  <span class="cap-item">
+    <span class="cap-icons">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+      <img src="assets/usuario.png" alt="" width="16" height="16">
+    </span>
+   
+  </span>
+  <span class="cap-item cap-area">
+    <img src="assets/medida.png" alt="" width="16" height="16">
+    <span>18 m²</span>
+  </span>
+</p>
+              <p>Una alternativa cómoda para dos personas que prefieren camas separadas.</p>
+              <button type="button" class="btn" data-modal="modal-dobles" aria-haspopup="dialog">Ver comodidades</button>
+            </div>
+
+            <dialog class="room-modal" id="modal-dobles" aria-labelledby="modal-dobles-title">
+              <button type="button" class="modal-close" data-close aria-label="Cerrar">&times;</button>
+              <img src="assets/logcompleto.png" alt="" width="100" height="80">
+              <h3 id="modal-dobles-title">Comodidades<br>Habitaciones dobles</h3>
+              <hr>
+              <!-- COMPLETAR: dejá solo las comodidades reales de esta habitación -->
+              <ul class="amenities">
+        <li><img src="assets/cama-individual.png" alt="" width="22" height="22"><span>2 camas individuales</span></li>
+        <li><img src="assets/wifi.png" alt="" width="22" height="22"><span>Wi-Fi en la habitación</span></li>
+        <li><img src="assets/television.png" alt="" width="22" height="22"><span>TV 43"</span></li>
+        <li><img src="assets/aire-acondicionado.png" alt="" width="22" height="22"><span>A/A frio-calor y calefacción centralizada</span></li>
+        <li><img src="assets/manta.png" alt="" width="22" height="22"><span>Ropa de cama y toallas</span></li>
+        <li><img src="assets/caja-fuerte.png" alt="" width="22" height="22"><span>Caja Fuerte</span></li>
+      
+        <li><img src="assets/secador-de-pelo.png" alt="" width="22" height="22"><span>Secador de pelo</span></li>
+        <li><img src="assets/trabajando-en-casa.png" alt="" width="22" height="22"><span>Escritorio</span></li>
+        <li><img src="assets/vestidor.png" alt="" width="22" height="22"><span>Vestidor</span></li>
+              </ul>
+              <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20de%20habitaciones%20dobles%20en%20el%20Hotel%20Cuatro%20Plazas." target="_blank" rel="noopener">Consultar disponibilidad</a>
+            </dialog>
+          </article>
+          <!-- ===== FIN TARJETA ===== -->
         </div>
       </div>
     </section>

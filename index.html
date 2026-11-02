@@ -26,11 +26,12 @@
   <meta property="og:image:alt" content="Logo del Hotel Cuatro Plazas, Casilda">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" type="image/svg+xml" href="assets/logohcp.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
   <link rel="stylesheet" href="css/styles.css">
 
   <!-- Datos estructurados (schema.org) -->
@@ -106,7 +107,7 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#inicio" aria-label="Hotel Cuatro Plazas, ir al inicio">
-        <img src="assets/logohcp.jpg" alt="Logo Hotel Cuatro Plazas" width="64" height="64">
+        <img src="assets/logo1.png" alt="Logo Hotel Cuatro Plazas" width="160" height="64">
         <span class="brand-text">
           <span class="brand-name">Cuatro Plazas</span>
           <span class="brand-sub">H O T E L</span>
@@ -194,13 +195,17 @@
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Alojamiento</p>
-          <h2 id="hab-title">Habitaciones en Casilda</h2>
+          <h2 id="hab-title">Habitaciones</h2>
           <p>Espacios amplios y luminosos para descansar después de un día de trabajo o de paseo.</p>
           <a class="link" href="habitaciones.html">Ver todas las habitaciones</a>
         </header>
         <div class="cards">
           <article class="card">
-            <div class="card-img img-room1" role="img" aria-label="Habitación del Hotel Cuatro Plazas, Casilda"></div>
+            <img 
+             class="card-img" 
+             src="./assets/habtriple.jpg" 
+            alt="Habitación del Hotel Cuatro Plazas, Casilda"
+  >
             <div class="card-body">
               <h3>Habitaciones</h3>
               <p>Ambientes cálidos y modernos pensados para el máximo confort. Consultanos por los distintos tipos y tarifas.</p>
@@ -208,7 +213,11 @@
             </div>
           </article>
           <article class="card">
-            <div class="card-img img-room2" role="img" aria-label="Detalle de habitación luminosa en Hotel Cuatro Plazas"></div>
+            <img 
+    class="card-img" 
+    src="./assets/masajes.jpg" 
+    alt="Habitación del Hotel Cuatro Plazas, Casilda"
+  >
             <div class="card-body">
               <h3>Viajes de negocios</h3>
               <p>Ubicación céntrica y atención personalizada para que tu estadía laboral sea simple y cómoda.</p>
@@ -216,7 +225,10 @@
             </div>
           </article>
           <article class="card">
-            <div class="card-img img-room3" role="img" aria-label="Estadía de placer en Casilda, Hotel Cuatro Plazas"></div>
+            <img 
+    class="card-img" 
+    src="./assets/piscina2.jpg" 
+    alt="Habitación del Hotel Cuatro Plazas, Casilda">       
             <div class="card-body">
               <h3>Escapadas y turismo</h3>
               <p>Alojate a dos cuadras de las cuatro plazas y recorré Casilda a pie.</p>
@@ -229,18 +241,19 @@
 
     <!-- PROMOCIONES -->
     <section class="section" id="promociones" aria-labelledby="promo-title">
-      <div class="container two-col reverse">
-        <div class="promo-img img-promo" role="img" aria-label="Promociones del Hotel Cuatro Plazas"></div>
-        <div>
-          <p class="eyebrow">Beneficios</p>
-          <h2 id="promo-title">Promociones y paquetes</h2>
-          <p>Tenemos promociones y beneficios durante el año para huéspedes y grupos. Escribinos por WhatsApp y te contamos las vigentes.</p>
-          <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20conocer%20las%20promociones%20vigentes" target="_blank" rel="noopener">Pedir promociones</a>
-          <a class="link" href="promociones.html">Ver promociones</a>
-        </div>
-      </div>
-    </section>
-
+  <div class="container two-col reverse">
+    <div class="promo-img">
+      <img src="assets/promoportada.jpg" alt="Descripción de lo que muestra la foto" loading="lazy" width="1200" height="900">
+    </div>
+    <div>
+      <p class="eyebrow">Beneficios</p>
+      <h2 id="promo-title">Promociones y paquetes</h2>
+      <p>Tenemos promociones y beneficios durante el año para huéspedes y grupos. Escribinos por WhatsApp y te contamos las vigentes.</p>
+      <a class="btn" href="https://wa.me/5493464680109?text=Hola%2C%20quisiera%20conocer%20las%20promociones%20vigentes" target="_blank" rel="noopener">Pedir promociones</a>
+      <a class="link" href="promociones.html">Ver promociones</a>
+    </div>
+  </div>
+</section>
     <!-- SALON DE EVENTOS -->
     <section class="section alt" id="salon-de-eventos" aria-labelledby="salon-title">
       <div class="container two-col">

@@ -182,7 +182,7 @@ address{font-style:normal}
 }
 @media (max-width:560px){.rooms-hero{min-height:auto}.rooms-hero-inner{padding-top:4rem}}
 
-/* Habitaciones: tarjetas con carrusel y ventana de comodidades */
+/*  tarjetas con carrusel y comodidades */
 .container.wide{width:min(1240px,100% - 2rem)}
 .rooms-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
 .rooms-grid .room-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 1rem)}
@@ -251,7 +251,7 @@ body.modal-open{overflow:hidden}
 
 /* Salón de eventos */
 .promo-hero .salon-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#234a73 0%,#346699 55%,#5d8fc2 100%);background-size:cover;background-position:center}
-/* Para poner la foto: .salon-hero-bg{background-image:url("../assets/img/salon.jpg")} */
+/* cuando este la foto debo descomentar aqui: .salon-hero-bg{background-image:url("../assets/img/salon.jpg")} */
 .centered{text-align:center}
 .salon-links{font-size:.95rem;margin-top:1.5rem}
 .salon-list{display:grid;gap:3.5rem}
@@ -303,11 +303,11 @@ promo-img{overflow:hidden}
 .hero .btn:hover,
 .cta-band .btn:hover{background:#4b5563}
 
-/* WhatsApp flotante */
+/* WhatsApp */
 .wa-float{position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .2s}
 .wa-float:hover{transform:scale(1.08);color:#fff}
 
-/* Animación de entrada */
+/* Animación cuando entra*/
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){

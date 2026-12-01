@@ -3,7 +3,7 @@
 
   var WA_NUMBER = '5493464680109';
 
-  // Año del footer
+  // Año footer
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
@@ -80,7 +80,7 @@
     });
   }
 
-  // Contacto -> correo / WhatsApp (sitio estático, sin backend)
+  // Contacto -> correo / WhatsApp 
   var contactForm = document.getElementById('contact-form');
   var contactMsg = document.getElementById('contact-msg');
   if (contactForm) {
@@ -138,7 +138,7 @@ if (photo) {
     });
   }
 
-  // Animación de entrada al hacer scroll
+  // Animación de entrada 
   var targets = document.querySelectorAll('.section .container, .card');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
@@ -151,7 +151,7 @@ if (photo) {
     }, { threshold: 0.12 });
     targets.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
   }
-  // Carruseles de fotos
+  // Carruseles
   document.querySelectorAll('.carousel').forEach(function (car) {
     var track = car.querySelector('.carousel-track');
     var slides = track.children;
@@ -180,7 +180,7 @@ if (photo) {
     paint();
   });
 
-  // Ventanas de comodidades (<dialog>)
+  // Ventanas de comodidades 
   document.querySelectorAll('[data-modal]').forEach(function (btn) {
     var dlg = document.getElementById(btn.getAttribute('data-modal'));
     if (!dlg || typeof dlg.showModal !== 'function') return;

@@ -80,24 +80,76 @@
     });
   }
 
-  // Contacto -> correo / WhatsApp 
+   // Contacto -> correo / WhatsApp 
   var contactForm = document.getElementById('contact-form');
   var contactMsg = document.getElementById('contact-msg');
   if (contactForm) {
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
-      var name = document.getElementById('name').value.trim();
-      var email = document.getElementById('email').value.trim();
-      var message = document.getElementById('message').value.trim();
-      if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        setMsg(contactMsg, 'Revisá nombre, email y mensaje.', 'error');
+      
+      
+      var nameInput = document.getElementById('name');
+      var emailInput = document.getElementById('email');
+      var messageInput = document.getElementById('message');
+
+      nameInput.classList.remove('error');
+      emailInput.classList.remove('error');
+      messageInput.classList.remove('error');
+
+      var name = nameInput.value.trim();
+      var email = emailInput.value.trim();
+      var message = messageInput.value.trim();
+      
+      var isValid = true;
+      var errorMessages = [];
+
+      
+      if (!name) {
+        nameInput.classList.add('error');
+        isValid = false;
+        errorMessages.push('nombre');
+      }
+      
+      // Validar email (vacío o formato incorrecto)
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        emailInput.classList.add('error');
+        isValid = false;
+        errorMessages.push('email');
+      }
+      
+      if (!message) {
+        messageInput.classList.add('error');
+        isValid = false;
+        errorMessages.push('mensaje');
+      }
+
+     
+      if (!isValid) {
+        var textoError = "Revisá ";
+        if (errorMessages.length === 1) {
+          textoError += errorMessages[0] + ".";
+        } else {
+          var ultimo = errorMessages.pop();
+          textoError += errorMessages.join(", ") + " y " + ultimo + ".";
+        }
+        setMsg(contactMsg, textoError, 'error');
         return;
       }
+
+      
       var subject = 'Consulta desde la web - ' + name;
       var body = message + '\n\n' + name + '\n' + email;
       setMsg(contactMsg, 'Abriendo tu programa de correo…', 'ok');
       window.location.href = 'mailto:contacto@hotelcuatroplazas.com.ar?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+
+    
+    var inputs = [document.getElementById('name'), document.getElementById('email'), document.getElementById('message')];
+    inputs.forEach(function(input) {
+      input.addEventListener('input', function() {
+        this.classList.remove('error');
+      });
     });
   }
 

@@ -55,7 +55,7 @@ p{margin:0 0 1em}
 
 /* Hero */
 .hero{position:relative;min-height:78vh;display:grid;align-items:center;color:#fff;
-  background:#234a73 url("../assets/hotel-cuatro-plazas-editada-v3.jpg") center 62%/cover no-repeat}
+  background:#234a73 url("../assets/hotel-cuatro-plazas-editada-v3.webp") center 62%/cover no-repeat}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,45,.5) 0%,rgba(10,25,45,.4) 50%,rgba(10,25,45,.10) 100%),linear-gradient(to top,rgba(10,25,45,.35),transparent 40%)}
 @media (max-width:760px){.hero-overlay{background:rgba(10,25,45,.62)}}
 .hero-content{position:relative;padding:5rem 0}

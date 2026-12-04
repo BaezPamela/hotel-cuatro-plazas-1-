@@ -385,3 +385,11 @@ promo-img{overflow:hidden}
   .availability-form{grid-template-columns:1fr}
 }
 @media (max-width:420px){.cap-area{margin-left:0}}
+.salon-image{
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  width: 100%;
+  aspect-ratio: 3 / 2;   /* reserva el espacio 600x400 */
+  background: #fff;      /* espacio en blanco */
+}

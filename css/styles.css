@@ -274,10 +274,27 @@ body.modal-open{overflow:hidden}
 .specs dt{font-weight:700;color:var(--blue-dark)}
 .specs dt::after{content:":"}
 .specs dd{margin:0}
+/* Imagen estática de cada salón */
+.salon-image{
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  width: 100%;
+}
+.salon-image img{
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+  aspect-ratio: 3 / 2; /* mantiene proporción 600x400 sin saltos */
+}
 @media (max-width:900px){
   .salon-row{grid-template-columns:1fr;gap:1.5rem}
   .salon-row .carousel{order:-1}
   .salon-row.reverse .salon-text{order:0}
+  .salon-row .salon-image{order:-1}     
+  .salon-row.reverse .salon-image{order:0} 
 }
 .amenities{list-style:none;margin:0 0 1.6rem;padding:0;display:grid;gap:.8rem}
 .amenities li{display:flex;align-items:center;gap:.8rem}

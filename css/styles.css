@@ -68,15 +68,15 @@ p{margin:0 0 1em}
 
 /* Availability */
 .availability{position:relative;z-index:2;margin-top:-52px}
-.availability-form{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:1rem;align-items:end;background:#fff;padding:1.3rem 1.5rem;border-radius:var(--radius);box-shadow:var(--shadow)}
+.availability-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1rem;align-items:end;background:#fff;padding:1.3rem 1.5rem;border-radius:var(--radius);box-shadow:var(--shadow)}
 .availability-form.frosted{background:rgba(15,25,40,.45)}
 .frosted label{font-size:.9rem}
 .form-msg{grid-column:1/-1;margin:0;font-size:.9rem;min-height:1.2em}
 .form-msg.error{color:#b3261e}
 .form-msg.ok{color:#1b7a3d}
-.field{display:flex;flex-direction:column;gap:.35rem}
+.field{display:flex;flex-direction:column;gap:.35rem;min-width:0}
 label{font-size:.82rem;font-weight:600;color:var(--blue-dark)}
-input,select,textarea{font:inherit;padding:.7rem .8rem;border:1px solid #cfd8e3;border-radius:10px;background:#fff;color:var(--text);width:100%}
+input,select,textarea{font:inherit;padding:.7rem .8rem;border:1px solid #cfd8e3;border-radius:10px;background:#fff;color:var(--text);width:100%;min-width:0;max-width:100%;box-sizing:border-box}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
 
 /* Sections */
@@ -164,7 +164,7 @@ input.error, textarea.error {
 /* Habitaciones: cabecera con foto y barra esmerilada */
 .rooms-hero{position:relative;min-height:80vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
 .rooms-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#234a73 0%,#346699 55%,#5d8fc2 100%);background-size:cover;background-position:center}
- .rooms-hero-bg{background-image:url("../assets/habtriple.jpg")} 
+ .rooms-hero-bg{background-image:url("../assets/habtriple.webp")} 
  .rooms-hero .breadcrumb,
 .rooms-hero-text h1,
 .rooms-hero-text .lead{text-shadow:0 2px 12px rgba(0,0,0,.55)}
@@ -369,7 +369,7 @@ promo-img{overflow:hidden}
 @media (max-width:900px){
   .cards,.gallery{grid-template-columns:repeat(2,1fr)}
   .two-col{grid-template-columns:1fr;gap:2rem}
-  .availability-form{grid-template-columns:1fr 1fr}
+  .availability-form{grid-template-columns:repeat(2,minmax(0,1fr))}
   .availability-form .btn{grid-column:1/-1}
 }
 @media (max-width:760px){
@@ -382,7 +382,7 @@ promo-img{overflow:hidden}
 @media (max-width:560px){
   .cards,.gallery{grid-template-columns:1fr}
   .section{padding:3.5rem 0}
-  .availability-form{grid-template-columns:1fr}
+  .availability-form{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:420px){.cap-area{margin-left:0}}
 .salon-image{
@@ -390,6 +390,14 @@ promo-img{overflow:hidden}
   overflow: hidden;
   box-shadow: var(--shadow);
   width: 100%;
-  aspect-ratio: 3 / 2;   /* reserva el espacio 600x400 */
-  background: #fff;      /* espacio en blanco */
+  aspect-ratio: 3 / 2;   
+  background: #fff;    
+}
+/*para safari*/
+.availability-form input[type="date"]{
+  -webkit-appearance:none;
+  appearance:none;
+  min-height:3rem;
+  display:block;
+  text-align:left;
 }

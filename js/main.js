@@ -140,7 +140,7 @@
       var subject = 'Consulta desde la web - ' + name;
       var body = message + '\n\n' + name + '\n' + email;
       setMsg(contactMsg, 'Abriendo tu programa de correo…', 'ok');
-      window.location.href = 'mailto:contacto@hotelcuatroplazas.com.ar?subject=' +
+      window.location.href = 'mailto:hotelcuatroplazas@knett.com.ar?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
 
